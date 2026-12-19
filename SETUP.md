@@ -128,18 +128,23 @@ The bottom strip of the Control Panel is the whole show.
 
 **Screens.** With two displays connected, the Playback window goes fullscreen on the second one by itself. If it lands on the wrong screen, or you plugged the projector in after launching, click **Reposition playback**. On a single screen (prepping at home), Playback is a small movable window; **Show / hide playback** tucks it away while you work.
 
-**When the videos can't go on the room's screen.** Put the Playback window on the teleprompter instead, so the singer reads the lyrics there. The room's screen keeps running player-pool's stage screen (`/show-stage`), and the host console decides what it shows:
+**When the videos can't go on the room's screen.** Put the Playback window on the teleprompter instead, so the singer reads the lyrics there. The room's screen keeps running player-pool's stage screen (`/show-stage`), and the host console decides what it shows.
 
-1. In the host console's **Karaoke** tab, under **Stage screen**, click **Upload logo…** and pick the karaoke logo (a PNG under 2 MB; a transparent background looks best). The same logo, its size slider and a Remove button are also in the **Show** tab under **Stage screen → Segment logo**.
-2. Tick **Segment logo**. The logo goes up on the room's screen.
-3. Tick **Up next and countdown**. From now on:
+The room's screen is best driven by a separate computer (or streaming stick) with a browser open on your **Pool address** followed by `/show-stage`, full screen. In Chrome or Edge, kiosk mode (`--kiosk`) hides everything else. It doesn't need the POOL_KEY. Turn off sleep, the screensaver and notifications on that computer. If the Wi-Fi blips, the page reconnects by itself, and a small dot in its top right corner turns green when it's live.
+
+1. In the host console's **Karaoke** tab, under **Stage screen**, click **Upload logo…** and pick the karaoke logo (a PNG under 2 MB; a transparent background looks best). Its size slider and a Remove button are in the **Show** tab under **Stage screen → Segment logo**.
+2. When the karaoke slot starts, tick **Open Mic mode**. The logo goes up on the room's screen, and from now on:
    - each time this app calls a singer up, the room's screen shows **UP NEXT**, their name, their song and the same countdown, then **GET READY** at zero;
    - the moment you press **Play**, the room's screen switches to the logo for the whole song;
    - a false start (stopped within 10 seconds) puts their card back up.
 
-Starting a trivia round, a draw or anything else from the host console takes the room's screen as usual. The next call-up takes it back. To take karaoke off the room's screen, untick both, or press **Show idle screen** in the Show tab.
+While Open Mic mode is on, **karaoke keeps the room's screen**. A trivia round, a draw, a cheer or anything else started from the host console still reaches the phones, but not the room's screen, and a red line at the top of every host console tab says so. Draws made meanwhile skip their spin.
 
-After the last singer, the big screen returns to your standby image (on a teleprompter setup, the room's screen keeps the logo). That's the night.
+To end the slot, untick **Open Mic mode** (or press **Switch off** on that red line). The room's screen then shows whatever you started during karaoke, or the idle screen if you started nothing. If you forget to upload a logo, Open Mic mode still works: the idle screen stands in for the logo.
+
+On the free Render plan, a restart of player-pool also clears the uploaded logo and turns Open Mic mode off. Keep the logo PNG on the host's device so you can upload it again and tick the switch.
+
+After the last singer, the big screen returns to your standby image (on a teleprompter setup, the room's screen keeps the logo until you untick **Open Mic mode**). That's the night.
 
 ---
 
@@ -149,7 +154,7 @@ After the last singer, the big screen returns to your standby image (on a telepr
 2. Plug in the video drive and the projector or second screen.
 3. Double-click the start file. Check that videos are indexed and the link lamp reads LINKED.
 4. Keep the app running and linked while sign-ups are open.
-5. Teleprompter setup only: in the host console's Karaoke tab, check the logo is uploaded, then tick **Segment logo** and **Up next and countdown**.
+5. Teleprompter setup only: open `/show-stage` full screen on the room's computer, check the logo is uploaded in the host console's Karaoke tab, and tick **Open Mic mode** when the slot starts.
 6. Fix No file rows, set start and end marks, drag the order.
 7. When the slot begins, click Start show.
 8. Press Play when each called singer has the mic. Skip and Emergency stop cover everything that goes sideways.
