@@ -132,15 +132,15 @@ The bottom strip of the Control Panel is the whole show.
 
 The room's screen is best driven by a separate computer (or streaming stick) with a browser open on your **Pool address** followed by `/show-stage`, full screen. In Chrome or Edge, kiosk mode (`--kiosk`) hides everything else. It doesn't need the POOL_KEY. Turn off sleep, the screensaver and notifications on that computer. If the Wi-Fi blips, the page reconnects by itself, and a small dot in its top right corner turns green when it's live.
 
-1. In the host console's **Karaoke** tab, under **Stage screen**, click **Upload logo…** and pick the karaoke logo (a PNG under 2 MB; a transparent background looks best). Its size slider and a Remove button are in the **Show** tab under **Stage screen → Segment logo**.
+1. In the host console's **Karaoke** tab, under **Stage screen**, click **Upload logo…** and pick the karaoke logo (a PNG under 2 MB; a transparent background looks best). A **Logo size** slider then appears beside **Open Mic mode**: it sets how much of the room's screen's height the logo fills during a song (above the UP NEXT card it is drawn at a little over half that, so the card always fits). The same slider, and a Remove button, are also in the **Show** tab under **Stage screen → Segment logo**.
 2. When the karaoke slot starts, tick **Open Mic mode**. The logo goes up on the room's screen, and from now on:
-   - each time this app calls a singer up, the room's screen shows **UP NEXT**, their name, their song and the same countdown, then **GET READY** at zero;
+   - each time this app calls a singer up, the room's screen shows **UP NEXT**, their name and the same countdown, then **GET READY** at zero. The song stays a surprise for the room until the intro plays: the singer sees it on their phone and on the teleprompter;
    - the moment you press **Play**, the room's screen switches to the logo for the whole song;
    - a false start (stopped within 10 seconds) puts their card back up.
 
-While Open Mic mode is on, **karaoke keeps the room's screen**. A trivia round, a draw, a cheer or anything else started from the host console still reaches the phones, but not the room's screen, and a red line at the top of every host console tab says so. Draws made meanwhile skip their spin.
+While Open Mic mode is on, **karaoke keeps the room's screen and the phones**. Every phone shows the **Karaoke** tab alone: Draw, Play and the other tabs are hidden until you switch the mode off. A trivia round, a draw, a cheer or anything else started from the host console reaches nobody meanwhile, neither the room's screen nor the phones, and a red line at the top of every host console tab says so. Nobody's phone buzzes for a draw, and draws made meanwhile skip their spin.
 
-To end the slot, untick **Open Mic mode** (or press **Switch off** on that red line). The room's screen then shows whatever you started during karaoke, or the idle screen if you started nothing. If you forget to upload a logo, Open Mic mode still works: the idle screen stands in for the logo.
+To end the slot, untick **Open Mic mode** (or press **Switch off** on that red line). The phones get their tabs back, and anyone you drew during karaoke gets the buzz and the call to the stage then. The room's screen shows whatever you started during karaoke, or the idle screen if you started nothing. If you forget to upload a logo, Open Mic mode still works: the idle screen stands in for the logo.
 
 On the free Render plan, a restart of player-pool also clears the uploaded logo and turns Open Mic mode off. Keep the logo PNG on the host's device so you can upload it again and tick the switch.
 
